@@ -265,17 +265,17 @@ operating system and hardware architecture.
 
 Commands used:
 
-in powershell:
-"systeminfo"
+```powershell
+systeminfo
+```
 
+```powershell
+wmic cpu get name
+```
 
-in powershell:
-"wmic cpu get name"
-
-
-in powershell:
-"wmic memorychip get capacity"
-
+```powershell
+wmic memorychip get capacity
+```
 
 ### What I observed
 
@@ -344,5 +344,4 @@ I also understood the difference between 32-bit and
 - https://www.amd.com/
 - https://www.microsoft.com/
 - https://www.khanacademy.org/computing
-
 
