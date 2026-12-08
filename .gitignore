@@ -1,1 +1,47 @@
 
+# Linux temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.txt
+
+# Virtual Machines
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+*.iso
+
+# Screenshots and temporary output
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build files
+dist/
+build/
+
