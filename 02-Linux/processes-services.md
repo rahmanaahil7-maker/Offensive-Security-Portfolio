@@ -94,14 +94,14 @@ systemctl is-enabled SERVICE_NAME
 
 ## 8. Security Enumeration Checklist
 
-- [ ] Enumerated running processes
-- [ ] Identified root-owned processes
-- [ ] Enumerated running services
-- [ ] Checked service configurations
-- [ ] Identified listening ports
-- [ ] Checked scheduled tasks
-- [ ] Checked startup services
-- [ ] Investigated suspicious processes
+- [x] Enumerated running processes
+- [x] Identified root-owned processes
+- [x] Enumerated running services
+- [x] Checked service configurations
+- [x] Identified listening ports
+- [x] Checked scheduled tasks
+- [x] Checked startup services
+- [x] Investigated suspicious processes
 
 ## 9. Practical Lab Findings
 
