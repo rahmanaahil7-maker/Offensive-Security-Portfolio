@@ -1,36 +1,86 @@
-# Linux Fundamentals & Administration
+# Linux for Offensive Security
 
-Welcome to my Linux learning and practical documentation repository.
+## Overview
+This section documents my Linux learning and practical experience focused on Offensive Security, Vulnerability Assessment and Penetration Testing (VAPT), and Red Teaming.
 
-This section contains my hands-on Linux learning, command-line operations, system administration, Bash scripting, and Linux security practices.
+My objective is to develop strong Linux administration, command-line, system enumeration, and Bash scripting skills required for penetration testing.
 
-My goal is to develop practical Linux skills required for **Vulnerability Assessment and Penetration Testing (VAPT), Red Teaming, and Offensive Security**.
+## Topics Covered
 
-## Learning Objectives
+### 1. Linux Fundamentals
+- Linux filesystem hierarchy
+- Absolute and relative paths
+- File and directory operations
+- File viewing and editing
+- Searching files and directories
 
-- Understand Linux architecture and filesystem hierarchy.
-- Work efficiently with Linux command-line tools.
-- Manage files, directories, users, and permissions.
-- Understand processes, services, and package management.
-- Learn Bash scripting and task automation.
-- Perform Linux system enumeration.
-- Understand privilege management and Linux security.
-- Practice Linux skills through hands-on labs.
+### 2. Users and Permissions
+- User and group management
+- File permissions (rwx)
+- chmod, chown and chgrp
+- Sudo privileges
+- SUID and SGID permissions
 
-## Repository Structure
+### 3. Process Management
+- Process identification
+- ps, top and htop
+- kill and pkill
+- Background and foreground processes
+- Service management using systemctl
 
-### 1. Fundamentals
+### 4. Linux Networking
+- ip and ifconfig
+- ss and netstat
+- ping and traceroute
+- DNS lookup using dig and nslookup
+- SSH and remote connections
+- Network interface enumeration
 
-Core Linux concepts and system operations.
+### 5. System Enumeration
+- System information gathering
+- Kernel version identification
+- User enumeration
+- Running services identification
+- Environment variable enumeration
+- Scheduled tasks and cron jobs
 
-- [Linux Basics](fundamentals/linux-basics.md)
-- [Filesystem Hierarchy](fundamentals/filesystem-hierarchy.md)
-- [File & Directory Management](fundamentals/file-directory-management.md)
-- [Users, Groups & Permissions](fundamentals/users-groups-permissions.md)
+### 6. Bash Scripting
+- Bash fundamentals
+- Variables and arguments
+- Conditional statements
+- Loops and functions
+- Automated system enumeration
 
-### 2. Linux Commands
+## Practical Labs
 
-Practical command-line operations.
+| Platform | Lab / Practice | Status |
+|---|---|---|
+| OverTheWire | Bandit Levels 0–10 | In Progress |
+| Kali Linux | Linux Command Practice | In Progress |
+| Personal Lab | Linux System Enumeration | Planned |
 
-- [Navigation Commands](commands/navigation-commands.md)
-- [File Operations](commands
+## Projects
+
+| Project | Description | Status |
+|---|---|---|
+| System Information Script | Collects basic Linux system information | Planned |
+| User Enumeration Script | Collects user and group information | Planned |
+| Log Analyzer | Analyses selected Linux log files | Planned |
+
+## Tools & Environment
+- Kali Linux
+- VirtualBox
+- Bash
+- Linux Terminal
+- Git & GitHub
+
+## Learning Resources
+- [Linux Journey](https://linuxjourney.com/)
+- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
+- [TryHackMe](https://tryhackme.com/)
+- [ExplainShell](https://explainshell.com/)
+
+## Progress Tracking
+I continuously update this section with practical exercises, scripts, lab writeups, and projects as I develop my Linux and Offensive Security skills.
+
+**Note:** All security testing and enumeration activities are performed in authorized lab environments.
