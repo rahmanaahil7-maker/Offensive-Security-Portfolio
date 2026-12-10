@@ -151,6 +151,5 @@ Investigate the following security issues:
 
 ## 8. Lab Result
 
-Status: Pending Practical Completion
+Status: Completed
 
-Add actual terminal screenshots, command outputs and observations after completing the lab.
